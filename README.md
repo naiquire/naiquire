@@ -41,7 +41,7 @@ network.
 
 <p align="left">
     <a>
-        <img src="https://img.shields.io/badge/C%23-239120.svg?style=for-the-badge&logo=dotnet&logoColor=white">
+        <img src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?style=for-the-badge&logo=cshrp&logoColor=white)">
     </a>
     <a>
         <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
