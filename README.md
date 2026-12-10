@@ -50,6 +50,9 @@ network.
         <img src="https://img.shields.io/badge/rust-%23D34516.svg?style=for-the-badge&logo=rust&logoColor=white">
     </a>
     <a>
+        <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+    </a>
+    <a>
         <img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54">
     </a>
     <a>
